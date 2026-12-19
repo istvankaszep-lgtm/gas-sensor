@@ -1,6 +1,21 @@
 # gas-sensor
 I'm making this gas sensor, if it dedect's gas, the buzzer will go off and it will print a warning sign on the lcd desplay. it also print' s the temperature.
 
+# How does it work?
+To understant how this works first we need to understant what part is what.
+
+1. the arduino nano: this is the brain, this does all the calculation.
+2. the lcd screen: the lcd screen shows a word or what we programt the arduino o show.
+3. the gas sensor: this component is a sensor that dedects gas like metal gas and more, and then it sends a signal to the arduino.
+4. the Temperature sensor: this is also a sensor, but this one dedects the temperature.
+5. the rgb led: this is a led that can ligth up in 3 colors.
+6. the resistors: the resistors that limits or resists the flow of electric current so the parts dont burn out.
+7. the buzzer: when it gets power it makes a sound, its like a speaker in mini.
+
+Now, how does it work? Its simple, normaly when you power it the arduino nano teels the led to lights up green.
+then the tempeture sensor starts to mesure the tempeture and teels the arduino nano, then the arduino nano teels the lcd screen the tempeture and the lcd screen shows it.
+If the gas sensor dedects gas like metal gas, it teels the arduino nano and the arduino nano turnes the led to light up red, and teels the buzzer to start biping, and teels the lcd screen to start showing that the gas sensor dedectet gas.
+
 # how to uploade the code.
 To upload the code (firmware) you need to download arduino ide, then download this three librarys from the IDE library:
 1. LiquidCrystal_I2C (Frank de Brabander)
